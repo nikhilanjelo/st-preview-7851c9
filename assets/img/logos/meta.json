@@ -1,0 +1,92 @@
+[
+ {
+  "k": "amex",
+  "name": "American Express",
+  "ar": 1.0,
+  "ink": 0.833
+ },
+ {
+  "k": "combank",
+  "name": "Commercial Bank",
+  "ar": 6.289,
+  "ink": 0.157
+ },
+ {
+  "k": "dialog",
+  "name": "Dialog",
+  "ar": 1.668,
+  "ink": 0.233
+ },
+ {
+  "k": "dominos",
+  "name": "Domino\u2019s",
+  "ar": 1.003,
+  "ink": 0.388
+ },
+ {
+  "k": "elephanthouse",
+  "name": "Elephant House",
+  "ar": 1.146,
+  "ink": 0.373
+ },
+ {
+  "k": "fanta",
+  "name": "Fanta",
+  "ar": 1.4,
+  "ink": 0.412
+ },
+ {
+  "k": "hsbc",
+  "name": "HSBC",
+  "ar": 2.0,
+  "ink": 0.5
+ },
+ {
+  "k": "johnkeells",
+  "name": "John Keells",
+  "ar": 0.646,
+  "ink": 0.402
+ },
+ {
+  "k": "knorr",
+  "name": "Knorr",
+  "ar": 1.202,
+  "ink": 0.567
+ },
+ {
+  "k": "lakme",
+  "name": "Lakm\u00e9",
+  "ar": 4.788,
+  "ink": 0.251
+ },
+ {
+  "k": "nescafe",
+  "name": "Nescaf\u00e9",
+  "ar": 3.575,
+  "ink": 0.424
+ },
+ {
+  "k": "pepsi",
+  "name": "Pepsi",
+  "ar": 1.0,
+  "ink": 0.492
+ },
+ {
+  "k": "pizzahut",
+  "name": "Pizza Hut",
+  "ar": 1.19,
+  "ink": 0.497
+ },
+ {
+  "k": "sampath",
+  "name": "Sampath Bank",
+  "ar": 1.016,
+  "ink": 0.402
+ },
+ {
+  "k": "visa",
+  "name": "Visa",
+  "ar": 3.077,
+  "ink": 0.516
+ }
+]
